@@ -21,6 +21,7 @@ My background is in Business Administration and fixed-asset management: I was th
 
 - **Data:** Python, pandas, SQL (SQLite), Power BI, Excel
 - **Automation & AI:** n8n, Google Gemini API, Claude and Claude Code, prompt engineering, structured outputs
+- **Cloud:** AWS, Google Cloud Platform (GCP)
 - **Web & tools:** JavaScript, HTML, CSS, Supabase, Git, GitHub Actions, pytest
 
 ## Contact
